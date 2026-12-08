@@ -1,10 +1,24 @@
 {
   "files": [
     {
-      "source": "https://bashlinker.alenwalak.workers.dev/iran/507xa5qZu4GQayAk",
-      "path": "bashlinker.alenwalak.workers.dev/iran/507xa5qZu4GQayAk",
-      "sha256": "7bbc064d2c64f1dc9ec7aade75dc467ce7fb08c0007f285a5dafe79997b853a4",
-      "size": 23255040
+      "source": "https://opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz",
+      "path": "opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz",
+      "sha256": "fea03236fe825c9fcdebe879dc227d88031580656769fb38742ccdd7cce90fa9",
+      "size": 133727913,
+      "chunked": true,
+      "chunk_size": 99614720,
+      "chunks": [
+        {
+          "path": "_chunks/opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz.parts/part0001",
+          "sha256": "fb90278cb0a96abdb48f8ed7230e168234dd65eddb177d528158caa2fbdefac4",
+          "size": 99614720
+        },
+        {
+          "path": "_chunks/opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz.parts/part0002",
+          "sha256": "02e1a9e78b73a3f5ebab942f6d8cbf6c7f40ef6d9226cb6fe6e8cc60a81adaab",
+          "size": 34113193
+        }
+      ]
     }
   ]
 }
