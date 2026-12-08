@@ -5,4 +5,4 @@
 # https://example.com/download?id=abc => tools/example.bin
 #
 # Add the external file URLs you want to mirror below.
-https://bashlinker.alenwalak.workers.dev/iran/507xa5qZu4GQayAk
+https://opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz
