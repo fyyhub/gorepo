@@ -5,4 +5,4 @@
 # https://example.com/download?id=abc => tools/example.bin
 #
 # Add the external file URLs you want to mirror below.
-https://opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz
+https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-s390x.tar.xz
