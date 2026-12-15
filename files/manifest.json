@@ -1,24 +1,10 @@
 {
   "files": [
     {
-      "source": "https://opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz",
-      "path": "opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz",
-      "sha256": "fea03236fe825c9fcdebe879dc227d88031580656769fb38742ccdd7cce90fa9",
-      "size": 133727913,
-      "chunked": true,
-      "chunk_size": 99614720,
-      "chunks": [
-        {
-          "path": "_chunks/opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz.parts/part0001",
-          "sha256": "fb90278cb0a96abdb48f8ed7230e168234dd65eddb177d528158caa2fbdefac4",
-          "size": 99614720
-        },
-        {
-          "path": "_chunks/opencode.ai/update/api/latest/cli/opencode/opencode-linux-x64.tar.gz.parts/part0002",
-          "sha256": "02e1a9e78b73a3f5ebab942f6d8cbf6c7f40ef6d9226cb6fe6e8cc60a81adaab",
-          "size": 34113193
-        }
-      ]
+      "source": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-s390x.tar.xz",
+      "path": "nodejs.org/dist/v26.15.0/node-v26.15.0-linux-s390x.tar.xz",
+      "sha256": "b0d7c8300c34e5695cf4fe50bca3f8613f89461835a7787f32f71db7b933fd2b",
+      "size": 33490412
     }
   ]
 }
