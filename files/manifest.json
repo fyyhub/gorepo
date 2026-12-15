@@ -1,10 +1,10 @@
 {
   "files": [
     {
-      "source": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-s390x.tar.xz",
-      "path": "nodejs.org/dist/v26.15.0/node-v26.15.0-linux-s390x.tar.xz",
-      "sha256": "b0d7c8300c34e5695cf4fe50bca3f8613f89461835a7787f32f71db7b933fd2b",
-      "size": 33490412
+      "source": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz",
+      "path": "nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz",
+      "sha256": "8cca2e7a67e8e7d21ba7929638b18c5ad1c77a3229c1105b687dd1522b7c3fc6",
+      "size": 34798980
     }
   ]
 }
