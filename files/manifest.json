@@ -1,10 +1,10 @@
 {
   "files": [
     {
-      "source": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz",
-      "path": "nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz",
-      "sha256": "8cca2e7a67e8e7d21ba7929638b18c5ad1c77a3229c1105b687dd1522b7c3fc6",
-      "size": 34798980
+      "source": "https://confluent-jars-412.app.workbuddy.host/confluent-4.1.2-jars.zip?sharecode=CNYB6HTSYP",
+      "path": "confluent-jars-412.app.workbuddy.host/confluent-4.1.2-jars-357965bf.zip",
+      "sha256": "43588e3ccf90d6800a53fa74e6b0d299b539f45bcbac4e114b51f0a142e449d9",
+      "size": 79825
     }
   ]
 }
