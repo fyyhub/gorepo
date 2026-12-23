@@ -5,4 +5,4 @@
 # https://example.com/download?id=abc => tools/example.bin
 #
 # Add the external file URLs you want to mirror below.
-https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz
+https://confluent-jars-412.app.workbuddy.host/confluent-4.1.2-jars.zip?sharecode=CNYB6HTSYP
